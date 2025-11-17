@@ -22,7 +22,6 @@
 
 #include <pxr/base/vt/value.h>
 #include <pxr/usd/usdShade/connectableAPI.h>
-#include <pxr/usd/usdShade/materialBindingAPI.h>
 #include <pxr/usd/usdShade/tokens.h>
 #include <pxr/usd/usdShade/types.h>
 
@@ -87,22 +86,6 @@ bool UsdShadeMaterialBindSurfaceOutput(const pxr::UsdShadeMaterial &material,
     }
 
     return surfaceOutput.ConnectToSource(surfaceSource);
-}
-
-bool UsdShadeMeshBindMaterial(const pxr::UsdGeomMesh &mesh,
-                              const pxr::UsdShadeMaterial &material,
-                              const pxr::TfToken &renderContext) {
-    if (!mesh || !material) {
-        return false;
-    }
-
-    pxr::UsdShadeMaterialBindingAPI bindingAPI =
-        pxr::UsdShadeMaterialBindingAPI::Apply(mesh.GetPrim());
-    if (!bindingAPI) {
-        return false;
-    }
-
-    return bindingAPI.Bind(material, renderContext);
 }
 
 } // namespace Overlay

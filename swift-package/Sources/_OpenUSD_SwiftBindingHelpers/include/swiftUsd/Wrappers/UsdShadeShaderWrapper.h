@@ -59,13 +59,6 @@ bool UsdShadeMaterialBindSurfaceOutput(
     const pxr::UsdShadeShader &shader,
     const pxr::TfToken &renderContext);
 
-/// Applies a material binding API to the mesh and binds the material for the
-/// specified render context. Returns `true` if the binding succeeds.
-bool UsdShadeMeshBindMaterial(
-    const pxr::UsdGeomMesh &mesh,
-    const pxr::UsdShadeMaterial &material,
-    const pxr::TfToken &renderContext);
-
 } // namespace Overlay
 
 #endif /* SWIFTUSD_WRAPPERS_USDSHADESHADERWRAPPER_H */
