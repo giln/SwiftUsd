@@ -1578,6 +1578,7 @@ module _OpenUSD_SwiftBindingHelpers {
     header "swiftUsd/Wrappers/HgiMetalWrapper.h"
     header "swiftUsd/Wrappers/HgiWrapper.h"
     header "swiftUsd/Wrappers/HioImageWrapper.h"
+    header "swiftUsd/Wrappers/UsdShadeShaderWrapper.h"
     header "swiftUsd/Wrappers/SdfProxyTypesIteratorWrapper.h"
     header "swiftUsd/Wrappers/SdfZipFileIteratorWrapper.h"
     header "swiftUsd/Wrappers/TfErrorMarkWrapper.h"
