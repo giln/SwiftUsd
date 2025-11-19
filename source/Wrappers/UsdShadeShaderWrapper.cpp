@@ -21,6 +21,7 @@
 #include "swiftUsd/Wrappers/UsdShadeShaderWrapper.h"
 
 #include <pxr/base/vt/value.h>
+#include <pxr/usd/sdf/types.h>
 #include <pxr/usd/usdShade/connectableAPI.h>
 #include <pxr/usd/usdShade/tokens.h>
 #include <pxr/usd/usdShade/types.h>
@@ -56,6 +57,53 @@ bool UsdShadeShaderSetInputColor3f(const pxr::UsdShadeShader &shader,
     pxr::UsdShadeShader &mutableShader = const_cast<pxr::UsdShadeShader &>(shader);
     auto input = mutableShader.CreateInput(inputName, pxr::SdfValueTypeNames->Color3f);
     return SetInputValue(input, pxr::VtValue(value));
+}
+
+bool UsdShadeShaderSetInputToken(const pxr::UsdShadeShader &shader,
+                                 const pxr::TfToken &inputName,
+                                 const pxr::TfToken &value) {
+    pxr::UsdShadeShader &mutableShader = const_cast<pxr::UsdShadeShader &>(shader);
+    auto input = mutableShader.CreateInput(inputName, pxr::SdfValueTypeNames->Token);
+    return SetInputValue(input, pxr::VtValue(value));
+}
+
+bool UsdShadeShaderSetInputAsset(const pxr::UsdShadeShader &shader,
+                                 const pxr::TfToken &inputName,
+                                 const pxr::SdfAssetPath &value) {
+    pxr::UsdShadeShader &mutableShader = const_cast<pxr::UsdShadeShader &>(shader);
+    auto input = mutableShader.CreateInput(inputName, pxr::SdfValueTypeNames->Asset);
+    return SetInputValue(input, pxr::VtValue(value));
+}
+
+bool UsdShadeShaderConnectInputToShaderOutput(
+    const pxr::UsdShadeShader &shader,
+    const pxr::TfToken &inputName,
+    const pxr::SdfValueTypeName &inputType,
+    const pxr::UsdShadeShader &sourceShader,
+    const pxr::TfToken &sourceOutputName,
+    const pxr::SdfValueTypeName &sourceType) {
+    pxr::UsdShadeShader &mutableShader = const_cast<pxr::UsdShadeShader &>(shader);
+    auto input = mutableShader.CreateInput(inputName, inputType);
+    if (!input) {
+        return false;
+    }
+
+    pxr::UsdShadeConnectableAPI sourceConnectable(sourceShader.GetPrim());
+    if (!sourceConnectable) {
+        return false;
+    }
+
+    pxr::UsdShadeConnectionSourceInfo source(
+        sourceConnectable,
+        sourceOutputName,
+        pxr::UsdShadeAttributeType::Output,
+        sourceType);
+
+    if (!source) {
+        return false;
+    }
+
+    return input.ConnectToSource(source);
 }
 
 bool UsdShadeMaterialBindSurfaceOutput(const pxr::UsdShadeMaterial &material,
