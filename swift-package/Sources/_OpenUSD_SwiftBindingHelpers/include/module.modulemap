@@ -1584,6 +1584,7 @@ module _OpenUSD_SwiftBindingHelpers {
     header "swiftUsd/Wrappers/TfErrorMarkWrapper.h"
     header "swiftUsd/Wrappers/UsdAppUtilsFrameRecorderWrapper.h"
     header "swiftUsd/Wrappers/UsdImagingGLEngineWrapper.h"
+    header "swiftUsd/Wrappers/UsdUtilsUsdzWrapper.h"
     header "swiftUsd/Wrappers/UsdPrimRangeIteratorWrapper.h"
     header "swiftUsd/Wrappers/UsdPrimTypeInfoWrapper.h"
     header "swiftUsd/Wrappers/VtDictionaryConstIteratorWrapper.h"
