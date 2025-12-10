@@ -8,12 +8,12 @@
 			<key>BinaryPath</key>
 			<string>MaterialXCore.framework/Versions/A/MaterialXCore</string>
 			<key>LibraryIdentifier</key>
-			<string>macos-arm64</string>
+			<string>macos-x86_64</string>
 			<key>LibraryPath</key>
 			<string>MaterialXCore.framework</string>
 			<key>SupportedArchitectures</key>
 			<array>
-				<string>arm64</string>
+				<string>x86_64</string>
 			</array>
 			<key>SupportedPlatform</key>
 			<string>macos</string>

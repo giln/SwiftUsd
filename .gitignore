@@ -7,3 +7,4 @@ swift-package/.tmp
 Package.resolved
 .symbol-graphs
 SwiftUsd.docc/.docc-build
+docs

@@ -64,7 +64,6 @@ extension Overlay.UsdGeomXformOp_Vector: __Overlay.StdVectorProtocol {}
 extension Overlay.String_Vector: __Overlay.StdVectorProtocol {}
 extension pxr.TfTokenVector: __Overlay.StdVectorProtocol {}
 extension pxr.SdfPathVector: __Overlay.StdVectorProtocol {}
-extension Overlay.Double_Vector: __Overlay.StdVectorProtocol {}
 
 
 #if canImport(SwiftUsd_PXR_ENABLE_IMAGING_SUPPORT)
