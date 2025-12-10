@@ -930,7 +930,7 @@ module _OpenUSD_SwiftBindingHelpers {
 
 // Swift can detect Usd feature flags at compile time by using `#if canImport(SwiftUsd_PXR_ENABLE_<flag>_SUPPORT)`
 
-module SwiftUsd_PXR_ENABLE_ALEMBIC_SUPPORT {}
+// module SwiftUsd_PXR_ENABLE_ALEMBIC_SUPPORT {}
 // module SwiftUsd_PXR_ENABLE_DRACO_SUPPORT {}
 // module SwiftUsd_PXR_ENABLE_EMBREE_SUPPORT {
 //     // Embree is not available on embedded platforms

@@ -1,7 +1,6 @@
 Usd installs:
 - /Users/gn/Dev/Perso/HouseCapture/SwiftUsd/openusd-builds/iOS/
 - /Users/gn/Dev/Perso/HouseCapture/SwiftUsd/openusd-builds/iOSSimulator/
-- /Users/gn/Dev/Perso/HouseCapture/SwiftUsd/openusd-builds/macOS/
 Usd install strategy: copyAndBundle
 Copied plugins:
 Symlinked plugins:
@@ -19,11 +18,12 @@ Feature flags:
   CMAKE_INSTALL_PREFIX: /Users/gn/Dev/Perso/HouseCapture/SwiftUsd/openusd-builds/iOS
   CMAKE_MACOSX_RPATH: ON
   CMAKE_OSX_ARCHITECTURES: arm64
+  CMAKE_OSX_DEPLOYMENT_TARGET: 17.0
   CMAKE_OSX_SYSROOT: /Applications/Xcode-15.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS17.5.sdk
   CMAKE_PREFIX_PATH: /Users/gn/Dev/Perso/HouseCapture/SwiftUsd/openusd-builds/iOS
   CMAKE_SYSTEM_NAME: iOS
   CMAKE_XCODE_ATTRIBUTE_ONLY_ACTIVE_ARCH: NO
-  PXR_BUILD_ALEMBIC_PLUGIN: ON
+  PXR_BUILD_ALEMBIC_PLUGIN: OFF
   PXR_BUILD_ANIMX_TESTS: OFF
   PXR_BUILD_DOCUMENTATION: OFF
   PXR_BUILD_DRACO_PLUGIN: OFF

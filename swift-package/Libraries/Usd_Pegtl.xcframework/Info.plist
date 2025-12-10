@@ -6,17 +6,19 @@
 	<array>
 		<dict>
 			<key>BinaryPath</key>
-			<string>Usd_Pegtl.framework/Versions/A/Usd_Pegtl</string>
+			<string>Usd_Pegtl.framework/Usd_Pegtl</string>
 			<key>LibraryIdentifier</key>
-			<string>macos-x86_64</string>
+			<string>ios-arm64-simulator</string>
 			<key>LibraryPath</key>
 			<string>Usd_Pegtl.framework</string>
 			<key>SupportedArchitectures</key>
 			<array>
-				<string>x86_64</string>
+				<string>arm64</string>
 			</array>
 			<key>SupportedPlatform</key>
-			<string>macos</string>
+			<string>ios</string>
+			<key>SupportedPlatformVariant</key>
+			<string>simulator</string>
 		</dict>
 		<dict>
 			<key>BinaryPath</key>
@@ -31,22 +33,6 @@
 			</array>
 			<key>SupportedPlatform</key>
 			<string>ios</string>
-		</dict>
-		<dict>
-			<key>BinaryPath</key>
-			<string>Usd_Pegtl.framework/Usd_Pegtl</string>
-			<key>LibraryIdentifier</key>
-			<string>ios-arm64-simulator</string>
-			<key>LibraryPath</key>
-			<string>Usd_Pegtl.framework</string>
-			<key>SupportedArchitectures</key>
-			<array>
-				<string>arm64</string>
-			</array>
-			<key>SupportedPlatform</key>
-			<string>ios</string>
-			<key>SupportedPlatformVariant</key>
-			<string>simulator</string>
 		</dict>
 	</array>
 	<key>CFBundlePackageType</key>

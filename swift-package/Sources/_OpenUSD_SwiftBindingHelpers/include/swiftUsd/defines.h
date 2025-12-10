@@ -24,7 +24,7 @@
 
 #include "pxr/base/arch/defines.h"
 
-#define SwiftUsd_PXR_ENABLE_ALEMBIC_SUPPORT 1
+#define SwiftUsd_PXR_ENABLE_ALEMBIC_SUPPORT 0
 #define SwiftUsd_PXR_ENABLE_DRACO_SUPPORT 0
 #define SwiftUsd_PXR_ENABLE_EMBREE_SUPPORT 0
 #define SwiftUsd_PXR_ENABLE_OPENCOLORIO_SUPPORT 0
