@@ -75,29 +75,9 @@ extension pxr.UsdPrimSiblingRange: __Overlay.OpenUSD_Sequence {}
 extension pxr.UsdPrimSiblingRange.const_iterator: __Overlay.OpenUSD_Sequence_const_iterator {}
 
 
-extension pxr.VtDictionary: CxxDictionary, CxxSequence {
+extension pxr.VtDictionary: CxxSequence {
     public typealias RawIterator = pxr.VtDictionary.const_iterator
-    public typealias RawMutableIterator = pxr.VtDictionary.iterator
-
-    public typealias Key = std.string
-    public typealias Value = pxr.VtValue
-    public typealias Size = size_type
-    public typealias InsertionResult = Overlay.VtDictionary_Iterator_Bool_Pair
     public typealias Element = pxr.VtDictionary.value_type
-
-    public mutating func __insertUnsafe(_ element: Self.Element) -> Self.InsertionResult {
-        __Overlay.insert(&self, element)
-    }
-    public func __findUnsafe(_ key: Self.Key) -> Self.RawIterator {
-        __Overlay.find(self, key)
-    }
-    public mutating func __findMutatingUnsafe(_ key: Self.Key) -> Self.RawMutableIterator {
-        __Overlay.findMutating(&self, key)
-    }
-    @discardableResult
-    public mutating func __eraseUnsafe(_ iter: RawMutableIterator) -> RawMutableIterator {
-        erase(iter)
-    }
 }
 
 extension pxr.VtDictionary.const_iterator: UnsafeCxxInputIterator {}
