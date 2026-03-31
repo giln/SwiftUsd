@@ -4008,7 +4008,6 @@ extension pxr.UsdVolImagingTokens_StaticTokenType: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.VdfScheduleInput: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.VdfScheduleNode: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.VdfDataManagerFacade: @unchecked Sendable {}
-@available(*, unavailable) extension pxr.VdfDataManagerHashTable: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.VdfExecutionStatsProcessor: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.VdfGrapherOptions: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.VdfGrapherOptions.NodeLimitVector: @unchecked Sendable {}
@@ -4751,7 +4750,6 @@ extension pxr.UsdVolImagingTokens_StaticTokenType: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.UsdImagingPluginLightAdapter: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.UsdImagingPluginLightFilterAdapter: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.UsdImagingPointsAdapter: @unchecked Sendable {}
-@available(*, unavailable) extension pxr.UsdImagingPointInstancerAdapter: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.UsdImagingPortalLightAdapter: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.UsdImagingRootOverridesSceneIndexRefPtr: @unchecked Sendable {}
 @available(*, unavailable) extension pxr.UsdImagingRootOverridesSceneIndex: @unchecked Sendable {}

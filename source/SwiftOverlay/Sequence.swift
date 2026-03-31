@@ -75,7 +75,7 @@ extension pxr.UsdPrimSiblingRange: __Overlay.OpenUSD_Sequence {}
 extension pxr.UsdPrimSiblingRange.const_iterator: __Overlay.OpenUSD_Sequence_const_iterator {}
 
 
-extension pxr.VtDictionary: CxxDictionary, CxxSequence {
+extension pxr.VtDictionary: CxxSequence {
     public typealias RawIterator = pxr.VtDictionary.const_iterator
     public typealias RawMutableIterator = pxr.VtDictionary.iterator
 
