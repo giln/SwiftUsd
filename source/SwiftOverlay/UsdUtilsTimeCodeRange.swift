@@ -21,17 +21,19 @@
 import Foundation
 import CxxStdlib
 
-extension pxr.UsdUtilsTimeCodeRange: CxxSequence {
-    public typealias Element = const_iterator.value_type
-    public typealias RawIterator = const_iterator
-}
-extension pxr.UsdUtilsTimeCodeRange.const_iterator: UnsafeCxxInputIterator {
-    public var pointee: value_type {
-        __Overlay.UsdUtilsTimeCodeRange_const_iterator__operatorStar(self)
-    }
-    
-    public typealias Pointee = value_type
-}
+// Disabled for Swift 6.2/Xcode 26: the imported C++ iterator no longer
+// satisfies UnsafeCxxInputIterator in this overlay.
+// extension pxr.UsdUtilsTimeCodeRange: CxxSequence {
+//     public typealias Element = const_iterator.value_type
+//     public typealias RawIterator = const_iterator
+// }
+// extension pxr.UsdUtilsTimeCodeRange.const_iterator: UnsafeCxxInputIterator {
+//     public var pointee: value_type {
+//         __Overlay.UsdUtilsTimeCodeRange_const_iterator__operatorStar(self)
+//     }
+//
+//     public typealias Pointee = value_type
+// }
 extension pxr.UsdUtilsTimeCodeRange: Codable {
     public func encode(to encoder: any Encoder) throws {
         var container = encoder.container(keyedBy: CodingKeys.self)

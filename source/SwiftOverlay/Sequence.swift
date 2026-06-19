@@ -75,13 +75,16 @@ extension pxr.UsdPrimSiblingRange: __Overlay.OpenUSD_Sequence {}
 extension pxr.UsdPrimSiblingRange.const_iterator: __Overlay.OpenUSD_Sequence_const_iterator {}
 
 
-extension pxr.VtDictionary: CxxSequence {
-    public typealias RawIterator = pxr.VtDictionary.const_iterator
-    public typealias Element = pxr.VtDictionary.value_type
-}
-
-extension pxr.VtDictionary.const_iterator: UnsafeCxxInputIterator {}
-extension pxr.VtDictionary.iterator: UnsafeCxxMutableInputIterator {}
+// Disabled for Swift 6.2/Xcode 26: these iterators currently import their
+// dereference operators as unavailable, so CxxSequence cannot be synthesized.
+// Re-enable when SwiftUsd provides explicit pointee accessors for them.
+// extension pxr.VtDictionary: CxxSequence {
+//     public typealias RawIterator = pxr.VtDictionary.const_iterator
+//     public typealias Element = pxr.VtDictionary.value_type
+// }
+//
+// extension pxr.VtDictionary.const_iterator: UnsafeCxxInputIterator {}
+// extension pxr.VtDictionary.iterator: UnsafeCxxMutableInputIterator {}
 
 
 
@@ -104,11 +107,13 @@ extension pxr.UsdMetadataValueMap {
 extension Overlay.TfDiagnosticBase_Shared_Ptr_Vector: CxxSequence {}
 extension pxr.UsdMetadataValueMap: CxxSequence {}
 
-extension pxr.UsdNotice.ObjectsChanged.PathRange: CxxSequence {
-    public typealias Element = pxr.SdfPath
-    public typealias RawIterator = pxr.UsdNotice.ObjectsChanged.PathRange.iterator
-}
-extension pxr.UsdNotice.ObjectsChanged.PathRange.iterator: UnsafeCxxInputIterator {}
+// Disabled for Swift 6.2/Xcode 26 for the same iterator import reason as
+// VtDictionary above.
+// extension pxr.UsdNotice.ObjectsChanged.PathRange: CxxSequence {
+//     public typealias Element = pxr.SdfPath
+//     public typealias RawIterator = pxr.UsdNotice.ObjectsChanged.PathRange.iterator
+// }
+// extension pxr.UsdNotice.ObjectsChanged.PathRange.iterator: UnsafeCxxInputIterator {}
 
 extension pxr.GfMultiInterval: CxxSequence {
     public typealias RawIterator = pxr.GfMultiInterval.const_iterator

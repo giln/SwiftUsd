@@ -23,9 +23,26 @@
 
 #include "pxr/pxr.h"
 #include "pxr/base/gf/half.h"
+#include "pxr/usd/sdf/assetPath.h"
 
 namespace __Overlay {
     float halfToFloat(pxr::GfHalf h);
+
+    inline std::string SdfAssetPath_GetAssetPath(const pxr::SdfAssetPath& path) {
+        return path.GetAssetPath();
+    }
+
+    inline std::string SdfAssetPath_GetAuthoredPath(const pxr::SdfAssetPath& path) {
+        return path.GetAuthoredPath();
+    }
+
+    inline std::string SdfAssetPath_GetEvaluatedPath(const pxr::SdfAssetPath& path) {
+        return path.GetEvaluatedPath();
+    }
+
+    inline std::string SdfAssetPath_GetResolvedPath(const pxr::SdfAssetPath& path) {
+        return path.GetResolvedPath();
+    }
 }
 
 #endif /* SWIFTUSD_SWIFTOVERLAY_TYPECONVERSIONINITIALIZERS_H */
